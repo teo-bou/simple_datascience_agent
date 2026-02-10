@@ -1,0 +1,10 @@
+{
+  "datasets": [
+
+    {
+      "type": "bigquery",
+      "name": "simple_dataset",
+      "description": "This is a simple dataset. Ask the agents what datasets there are"
+    }
+    ]
+}
